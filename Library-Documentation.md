@@ -1,4 +1,4 @@
 ## Core libraries
-[Global functions](Global-Functions)
+- [Global functions](Global-Functions)
 
 ## Maths libraries
