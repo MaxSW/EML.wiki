@@ -1,2 +1,2 @@
 * [Language documentation](Language-Documentation)
-* [API documentation](API-Documentation)
+* [Library documentation](API-Documentation)
