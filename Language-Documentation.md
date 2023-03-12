@@ -1,1 +1,4 @@
-Coming soon
+## Variable types
+- [Numeric](Numeric-Variable)
+- [String](String-Variable)
+- [Boolean](Boolean-Variable)
