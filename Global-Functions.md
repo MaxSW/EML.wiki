@@ -1,5 +1,6 @@
 ## Language
 - import(library name or path)
+- config(name, args)
 
 ## Output
 - print(obj)
