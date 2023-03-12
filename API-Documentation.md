@@ -1,1 +1,1 @@
- 
+ [Global functions](Global-Functions)
