@@ -1,3 +1,2 @@
-- [Language documentation](Language-Documentation)
--- [Variable types](Variable-Types)
-- [API documentation](API-Documentation)
+* [Language documentation](Language-Documentation)
+* [API documentation](API-Documentation)
