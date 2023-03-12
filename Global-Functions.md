@@ -7,5 +7,5 @@
 ## Maths
 - exp()
 - ln()
-- pi
-- e
+- pi [constant]
+- e [constant]
